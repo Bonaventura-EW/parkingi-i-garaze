@@ -1,77 +1,152 @@
 {
-  "generated_at": "29.11.2026 23:09",
+  "generated_at": "30.11.2026 16:42",
   "sources": [
     "olx.pl",
     "otodom.pl (via OLX)"
   ],
   "city": "Lublin",
   "stats": {
-    "total_offers": 74,
+    "total_offers": 95,
     "garaz_sprzedaz": {
-      "count": 21,
-      "avg": 109710,
-      "min": 80000,
+      "count": 32,
+      "avg": 98666,
+      "min": 41500,
       "max": 166500
     },
     "garaz_wynajem": {
-      "count": 20,
-      "avg": 583,
+      "count": 26,
+      "avg": 578,
       "min": 150,
       "max": 1999
     },
     "parking_wynajem": {
-      "count": 23,
-      "avg": 329,
+      "count": 25,
+      "avg": 321,
       "min": 100,
       "max": 500
     },
     "parking_sprzedaz": {
-      "count": 9,
-      "avg": 56033,
+      "count": 11,
+      "avg": 63482,
       "min": 34900,
-      "max": 85000
+      "max": 109000
     }
   },
   "markers": [
     {
       "coords": {
-        "lat": 51.2476,
-        "lon": 22.5467
+        "lat": 51.2589,
+        "lon": 22.573
       },
-      "address": "Aleje Racławickie 10",
+      "address": "Unicka 4",
       "offers": [
         {
-          "id": "1093044381",
-          "url": "https://www.olx.pl/d/oferta/miejsce-postojowe-do-wynajecia-unia-art-residence-al-raclawickie-10-lublin-CID3-ID1bYiM5.html?search_reason=search%7Cpromoted",
+          "id": "1115648155",
+          "url": "https://www.olx.pl/d/oferta/miejsce-parkingowe-do-wynajecia-ul-unicka4-wiktoryn-CID3-ID1dw935.html?search_reason=search%7Cpromoted",
           "source": "olx",
-          "title": "miejsce postojowe do wynajęcia  Unia Art Residence Al.Racławickie 10 Lublin",
-          "price": 500,
+          "title": "Miejsce parkingowe do wynajęcia  ul Unicka4   WIKTORYN",
+          "price": 300,
           "negotiable": false,
           "transaction": "wynajem",
           "type": "miejsce_parkingowe",
-          "lat": 51.247564,
-          "lon": 22.546656,
+          "lat": 51.25893,
+          "lon": 22.573018,
           "precision": "exact",
-          "address": "Aleje Racławickie 10",
-          "loc_raw": "Lublin - Odświeżono dzisiaj o 15:17",
+          "address": "Unicka 4",
+          "loc_raw": "Lublin - 29 listopada 2026",
           "date_iso": "2026-11-29",
-          "date_label": "odświeżono dzisiaj o 15:17",
+          "date_label": "29 listopada 2026",
           "area_m2": null,
           "price_per_m2": null,
           "promoted": true,
+          "price_history": [
+            300
+          ],
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "first_seen": "2026-11-30",
+          "is_new": true,
+          "reactivated": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        },
+        {
+          "id": "1082516148",
+          "url": "https://www.olx.pl/d/oferta/miejsce-postojowe-w-garazu-podziemnym-lublin-ul-unicka-4-os-wiktoryn-CID3-ID1bg7TS.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "miejsce postojowe w garażu podziemnym Lublin ul. Unicka 4 (oś. Wiktoryn)",
+          "price": 300,
+          "negotiable": false,
+          "transaction": "wynajem",
+          "type": "miejsce_parkingowe",
+          "lat": 51.25893,
+          "lon": 22.573018,
+          "precision": "exact",
+          "address": "Unicka 4",
+          "loc_raw": "Lublin - 15 października 2026",
+          "date_iso": "2026-10-15",
+          "date_label": "15 października 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
           "reactivated": false,
           "price_trend": null,
           "previous_price": null,
           "price_changed_at": null,
           "price_history": [
-            500
+            300
           ],
-          "first_seen": "2026-11-23",
+          "first_seen": "2026-07-01",
           "is_new": false,
-          "last_refreshed_at": "2026-11-29",
+          "last_refreshed_at": null,
+          "active": false,
+          "last_seen": "2026-11-09",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2249,
+        "lon": 22.4938
+      },
+      "address": "Kryształowa 4",
+      "offers": [
+        {
+          "id": "1115448249",
+          "url": "https://www.otodom.pl/oferta/garaz-z-antresola-16-22-m-krysztalowa-4-licytacja-od-60-000-zl-ID4EbUf",
+          "source": "otodom",
+          "title": "Garaż z antresolą 16,22 m², Kryształowa 4, licytacja od 60 000 zł",
+          "price": 80400,
+          "negotiable": false,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.224912,
+          "lon": 22.493798,
+          "precision": "exact",
+          "address": "Kryształowa 4",
+          "loc_raw": "Lublin - 28 listopada 2026",
+          "date_iso": "2026-11-28",
+          "date_label": "28 listopada 2026",
+          "area_m2": 16.22,
+          "price_per_m2": 4957,
+          "promoted": false,
+          "reactivated": true,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            80400
+          ],
+          "first_seen": "2026-11-29",
+          "is_new": false,
+          "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": true
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
         }
       ]
     },
@@ -95,9 +170,9 @@
           "lon": 22.525083,
           "precision": "district",
           "address": "Czuby",
-          "loc_raw": "Lublin - Dzisiaj o 08:19",
+          "loc_raw": "Lublin - 29 listopada 2026",
           "date_iso": "2026-11-29",
-          "date_label": "dzisiaj o 08:19",
+          "date_label": "29 listopada 2026",
           "area_m2": null,
           "price_per_m2": null,
           "promoted": false,
@@ -112,91 +187,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.2683,
-        "lon": 22.5198
-      },
-      "address": "Relaksowa 12",
-      "offers": [
-        {
-          "id": "1113649558",
-          "url": "https://www.olx.pl/d/oferta/syndyk-sprzeda-garaz-w-lublinie-ul-relaksowa-12-CID3-ID1dmL7E.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Syndyk sprzeda garaż w Lublinie ul. Relaksowa 12",
-          "price": 80000,
-          "negotiable": false,
-          "transaction": "sprzedaz",
-          "type": "garaz",
-          "lat": 51.268269,
-          "lon": 22.519805,
-          "precision": "exact",
-          "address": "Relaksowa 12",
-          "loc_raw": "Lublin - 20 listopada 2026",
-          "date_iso": "2026-11-20",
-          "date_label": "20 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            80000
-          ],
-          "first_seen": "2026-11-20",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.2227,
-        "lon": 22.5274
-      },
-      "address": "Na Stoku",
-      "offers": [
-        {
-          "id": "1114404894",
-          "url": "https://www.olx.pl/d/oferta/garaz-murowany-spoldzielczo-wlasnosciowy-16m2-kw-od-reki-prad-CID3-ID1dpWCu.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Garaż murowany spółdzielczo-własnościowy - 16m2. KW od reki, prąd",
-          "price": 105000,
-          "negotiable": false,
-          "transaction": "sprzedaz",
-          "type": "garaz",
-          "lat": 51.222692,
-          "lon": 22.5274,
-          "precision": "street",
-          "address": "Na Stoku",
-          "loc_raw": "Lublin - 24 listopada 2026",
-          "date_iso": "2026-11-24",
-          "date_label": "24 listopada 2026",
-          "area_m2": 16.0,
-          "price_per_m2": 6562,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            105000
-          ],
-          "first_seen": "2026-11-24",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -238,7 +229,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         },
         {
@@ -272,6 +263,132 @@
           "last_refreshed_at": null,
           "active": false,
           "last_seen": "2026-11-18",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2605,
+        "lon": 22.569
+      },
+      "address": "Ludwika Hirszfelda",
+      "offers": [
+        {
+          "id": "1100909669",
+          "url": "https://www.olx.pl/d/oferta/garaz-17-20m2-na-sprzedaz-przy-ulicy-hirszfelda-CID3-ID1cwiTz.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "GARAZ 17,20m2 na sprzedaz przy ulicy Hirszfelda",
+          "price": 110000,
+          "negotiable": false,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.260513,
+          "lon": 22.568976,
+          "precision": "street",
+          "address": "Ludwika Hirszfelda",
+          "loc_raw": "Lublin - Dzisiaj o 05:33",
+          "date_iso": "2026-11-30",
+          "date_label": "dzisiaj o 05:33",
+          "area_m2": 17.2,
+          "price_per_m2": 6395,
+          "promoted": false,
+          "reactivated": true,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            110000
+          ],
+          "first_seen": "2026-09-27",
+          "is_new": false,
+          "last_refreshed_at": "2026-10-24",
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2683,
+        "lon": 22.5198
+      },
+      "address": "Relaksowa 12",
+      "offers": [
+        {
+          "id": "1113649558",
+          "url": "https://www.olx.pl/d/oferta/syndyk-sprzeda-garaz-w-lublinie-ul-relaksowa-12-CID3-ID1dmL7E.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Syndyk sprzeda garaż w Lublinie ul. Relaksowa 12",
+          "price": 80000,
+          "negotiable": false,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.268269,
+          "lon": 22.519805,
+          "precision": "exact",
+          "address": "Relaksowa 12",
+          "loc_raw": "Lublin - 20 listopada 2026",
+          "date_iso": "2026-11-20",
+          "date_label": "20 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            80000
+          ],
+          "first_seen": "2026-11-20",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2227,
+        "lon": 22.5274
+      },
+      "address": "Na Stoku",
+      "offers": [
+        {
+          "id": "1114404894",
+          "url": "https://www.olx.pl/d/oferta/garaz-murowany-spoldzielczo-wlasnosciowy-16m2-kw-od-reki-prad-CID3-ID1dpWCu.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Garaż murowany spółdzielczo-własnościowy - 16m2. KW od reki, prąd",
+          "price": 105000,
+          "negotiable": false,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.222692,
+          "lon": 22.5274,
+          "precision": "street",
+          "address": "Na Stoku",
+          "loc_raw": "Lublin - 24 listopada 2026",
+          "date_iso": "2026-11-24",
+          "date_label": "24 listopada 2026",
+          "area_m2": 16.0,
+          "price_per_m2": 6562,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            105000
+          ],
+          "first_seen": "2026-11-24",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -316,7 +433,49 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2409,
+        "lon": 22.5313
+      },
+      "address": "Grażyny",
+      "offers": [
+        {
+          "id": "1115712503",
+          "url": "https://www.olx.pl/d/oferta/lublin-lsm-ul-grazyny-garaz-do-wynajecia-dostepny-od-zaraz-CID3-ID1dwpMX.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Lublin, LSM ul. Grażyny - garaż do wynajęcia dostępny od zaraz",
+          "price": 400,
+          "negotiable": false,
+          "transaction": "wynajem",
+          "type": "garaz",
+          "lat": 51.240884,
+          "lon": 22.531288,
+          "precision": "street",
+          "address": "Grażyny",
+          "loc_raw": "Lublin - 29 listopada 2026",
+          "date_iso": "2026-11-29",
+          "date_label": "29 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            400
+          ],
+          "first_seen": "2026-11-29",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -358,49 +517,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.2409,
-        "lon": 22.5313
-      },
-      "address": "Grażyny",
-      "offers": [
-        {
-          "id": "1115712503",
-          "url": "https://www.olx.pl/d/oferta/lublin-lsm-ul-grazyny-garaz-do-wynajecia-dostepny-od-zaraz-CID3-ID1dwpMX.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Lublin, LSM ul. Grażyny - garaż do wynajęcia dostępny od zaraz",
-          "price": 400,
-          "negotiable": false,
-          "transaction": "wynajem",
-          "type": "garaz",
-          "lat": 51.240884,
-          "lon": 22.531288,
-          "precision": "street",
-          "address": "Grażyny",
-          "loc_raw": "Lublin - Dzisiaj o 21:48",
-          "date_iso": "2026-11-29",
-          "date_label": "dzisiaj o 21:48",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "price_history": [
-            400
-          ],
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "first_seen": "2026-11-29",
-          "is_new": true,
-          "reactivated": false,
-          "last_refreshed_at": null,
-          "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -443,7 +560,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         },
         {
@@ -484,84 +601,42 @@
     },
     {
       "coords": {
-        "lat": 51.2701,
-        "lon": 22.5836
+        "lat": 51.271,
+        "lon": 22.5424
       },
-      "address": "Tomasza Strzembosza 1",
+      "address": "Melomanów 1",
       "offers": [
         {
-          "id": "1115711070",
-          "url": "https://www.olx.pl/d/oferta/lublin-ponikwoda-ul-strzembosza-1-miejsce-parkingowe-podziemne-na-wynajem-CID3-ID1dwppQ.html?search_reason=search%7Corganic",
+          "id": "1108591769",
+          "url": "https://www.olx.pl/d/oferta/wynajme-garaz-ul-melomanow-1-lublin-CID3-ID1d1xmp.html?search_reason=search%7Corganic",
           "source": "olx",
-          "title": "Lublin, Ponikwoda, ul. Strzembosza 1 - miejsce parkingowe podziemne na wynajem",
-          "price": 250,
+          "title": "Wynajmę garaż, ul. Melomanów 1 Lublin",
+          "price": 500,
           "negotiable": false,
           "transaction": "wynajem",
-          "type": "miejsce_parkingowe",
-          "lat": 51.270108,
-          "lon": 22.583647,
-          "precision": "exact",
-          "address": "Tomasza Strzembosza 1",
-          "loc_raw": "Lublin - Dzisiaj o 21:36",
-          "date_iso": "2026-11-29",
-          "date_label": "dzisiaj o 21:36",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "price_history": [
-            250
-          ],
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "first_seen": "2026-11-29",
-          "is_new": true,
-          "reactivated": false,
-          "last_refreshed_at": null,
-          "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.27,
-        "lon": 22.542
-      },
-      "address": "Melomanów",
-      "offers": [
-        {
-          "id": "1115711125",
-          "url": "https://www.olx.pl/d/oferta/garaz-pod-budynkiem-do-wynajecia-lublin-czechow-melomanow-CID3-ID1dwpqJ.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "garaz pod budynkiem do wynajecia  Lublin czechow melomanow",
-          "price": 490,
-          "negotiable": true,
-          "transaction": "wynajem",
           "type": "garaz",
-          "lat": 51.269988,
-          "lon": 22.542008,
-          "precision": "street",
-          "address": "Melomanów",
-          "loc_raw": "Lublin - Dzisiaj o 21:38",
-          "date_iso": "2026-11-29",
-          "date_label": "dzisiaj o 21:38",
+          "lat": 51.270975,
+          "lon": 22.542367,
+          "precision": "exact",
+          "address": "Melomanów 1",
+          "loc_raw": "Lublin - Dzisiaj o 16:13",
+          "date_iso": "2026-11-30",
+          "date_label": "dzisiaj o 16:13",
           "area_m2": null,
           "price_per_m2": null,
           "promoted": false,
-          "price_history": [
-            490
-          ],
+          "reactivated": true,
           "price_trend": null,
           "previous_price": null,
           "price_changed_at": null,
-          "first_seen": "2026-11-29",
-          "is_new": true,
-          "reactivated": false,
+          "price_history": [
+            500
+          ],
+          "first_seen": "2026-10-29",
+          "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -603,7 +678,7 @@
           "is_new": false,
           "last_refreshed_at": "2026-11-25",
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -645,7 +720,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -687,7 +762,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -731,7 +806,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         },
         {
@@ -814,7 +889,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -857,7 +932,7 @@
           "is_new": false,
           "last_refreshed_at": "2026-11-08",
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         },
         {
@@ -891,6 +966,48 @@
           "last_refreshed_at": null,
           "active": false,
           "last_seen": "2026-11-01",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2701,
+        "lon": 22.5836
+      },
+      "address": "Tomasza Strzembosza 1",
+      "offers": [
+        {
+          "id": "1115711070",
+          "url": "https://www.olx.pl/d/oferta/lublin-ponikwoda-ul-strzembosza-1-miejsce-parkingowe-podziemne-na-wynajem-CID3-ID1dwppQ.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Lublin, Ponikwoda, ul. Strzembosza 1 - miejsce parkingowe podziemne na wynajem",
+          "price": 250,
+          "negotiable": false,
+          "transaction": "wynajem",
+          "type": "miejsce_parkingowe",
+          "lat": 51.270108,
+          "lon": 22.583647,
+          "precision": "exact",
+          "address": "Tomasza Strzembosza 1",
+          "loc_raw": "Lublin - 29 listopada 2026",
+          "date_iso": "2026-11-29",
+          "date_label": "29 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            250
+          ],
+          "first_seen": "2026-11-29",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -932,7 +1049,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -974,50 +1091,56 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
     },
     {
       "coords": {
-        "lat": 51.2523,
-        "lon": 22.5254
+        "lat": 51.257,
+        "lon": 22.543
       },
-      "address": "Żołnierska 3",
+      "address": "Ludomira Michała Rogowskiego 9",
       "offers": [
         {
-          "id": "1085856871",
-          "url": "https://www.olx.pl/d/oferta/miejsce-postojowe-zolnierska-3-CID3-ID1bu8Yw.html?search_reason=search%7Corganic",
+          "id": "1103452519",
+          "url": "https://www.olx.pl/d/oferta/sprzedam-garaz-czechow-rogowskiego-9-CID3-ID1cFYph.html?search_reason=search%7Corganic",
           "source": "olx",
-          "title": "Miejsce postojowe Żołnierska 3",
-          "price": 400,
-          "negotiable": false,
-          "transaction": "wynajem",
-          "type": "miejsce_parkingowe",
-          "lat": 51.25228,
-          "lon": 22.525367,
+          "title": "Sprzedam garaż Czechów Rogowskiego 9",
+          "price": 122000,
+          "negotiable": true,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.256979,
+          "lon": 22.54299,
           "precision": "exact",
-          "address": "Żołnierska 3",
-          "loc_raw": "Lublin - Odświeżono dzisiaj o 14:21",
-          "date_iso": "2026-11-29",
-          "date_label": "odświeżono dzisiaj o 14:21",
+          "address": "Ludomira Michała Rogowskiego 9",
+          "loc_raw": "Lublin - Odświeżono dnia 23 listopada 2026",
+          "date_iso": "2026-11-23",
+          "date_label": "Odświeżono dnia 23 listopada 2026",
           "area_m2": null,
           "price_per_m2": null,
           "promoted": false,
           "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
+          "price_trend": "down",
+          "previous_price": 123000,
+          "price_changed_at": "2026-11-27",
           "price_history": [
-            400
+            145000,
+            140000,
+            135000,
+            130000,
+            125000,
+            123000,
+            122000
           ],
-          "first_seen": "2026-11-22",
+          "first_seen": "2026-10-08",
           "is_new": false,
-          "last_refreshed_at": "2026-11-29",
+          "last_refreshed_at": "2026-11-23",
           "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": true
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
         }
       ]
     },
@@ -1059,7 +1182,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         },
         {
@@ -1093,7 +1216,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         },
         {
@@ -1126,7 +1249,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         },
         {
@@ -1159,7 +1282,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         },
         {
@@ -1192,7 +1315,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         },
         {
@@ -1225,8 +1348,308 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
+        },
+        {
+          "id": "1115788779",
+          "url": "https://www.otodom.pl/oferta/sprzedam-garaz-ID4EcJk",
+          "source": "otodom",
+          "title": "Sprzedam Garaż",
+          "price": 100000,
+          "negotiable": false,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.247708,
+          "lon": 22.55408,
+          "precision": "unknown",
+          "address": "Lublin (lokalizacja nieznana)",
+          "loc_raw": "Puławy - Dzisiaj o 10:18",
+          "date_iso": "2026-11-30",
+          "date_label": "dzisiaj o 10:18",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "price_history": [
+            100000
+          ],
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "first_seen": "2026-11-30",
+          "is_new": true,
+          "reactivated": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        },
+        {
+          "id": "1114422568",
+          "url": "https://www.olx.pl/d/oferta/garaz-do-wynajecia-CID3-ID1dq0dy.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Garaż do wynajęcia",
+          "price": 500,
+          "negotiable": false,
+          "transaction": "wynajem",
+          "type": "garaz",
+          "lat": 51.247708,
+          "lon": 22.55408,
+          "precision": "unknown",
+          "address": "Lublin (lokalizacja nieznana)",
+          "loc_raw": "Puławy - 28 listopada 2026",
+          "date_iso": "2026-11-28",
+          "date_label": "28 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "price_history": [
+            500
+          ],
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "first_seen": "2026-11-30",
+          "is_new": true,
+          "reactivated": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        },
+        {
+          "id": "1104842475",
+          "url": "https://www.olx.pl/d/oferta/garaz-do-wynajecia-wygodne-manewrowanie-CID3-ID1cLNZW.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "GARAŻ DO WYNAJĘCIA – wygodne manewrowanie!",
+          "price": 499,
+          "negotiable": true,
+          "transaction": "wynajem",
+          "type": "garaz",
+          "lat": 51.247708,
+          "lon": 22.55408,
+          "precision": "unknown",
+          "address": "Lublin (lokalizacja nieznana)",
+          "loc_raw": "Puławy - 25 listopada 2026",
+          "date_iso": "2026-11-25",
+          "date_label": "25 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": true,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            499
+          ],
+          "first_seen": "2026-11-26",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        },
+        {
+          "id": "1114482374",
+          "url": "https://www.olx.pl/d/oferta/sprzedam-garaz-w-pulawach-CID3-ID1dqfMa.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "sprzedam garaż w puławach",
+          "price": 65000,
+          "negotiable": false,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.247708,
+          "lon": 22.55408,
+          "precision": "unknown",
+          "address": "Lublin (lokalizacja nieznana)",
+          "loc_raw": "Puławy - 24 listopada 2026",
+          "date_iso": "2026-11-24",
+          "date_label": "24 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": true,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            65000
+          ],
+          "first_seen": "2026-11-24",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        },
+        {
+          "id": "1114482142",
+          "url": "https://www.olx.pl/d/oferta/sprzedam-garaz-w-pulawach-CID3-ID1dqfIq.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "sprzedam garaż w puławach",
+          "price": 65000,
+          "negotiable": false,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.247708,
+          "lon": 22.55408,
+          "precision": "unknown",
+          "address": "Lublin (lokalizacja nieznana)",
+          "loc_raw": "Puławy - 24 listopada 2026",
+          "date_iso": "2026-11-24",
+          "date_label": "24 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": true,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            65000
+          ],
+          "first_seen": "2026-11-24",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        },
+        {
+          "id": "1090690096",
+          "url": "https://www.olx.pl/d/oferta/sprzedam-garaz-przy-zakladach-azotowych-pulawy-CID3-ID1bOqjK.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Sprzedam garaż przy Zakładach Azotowych Puławy",
+          "price": 49000,
+          "negotiable": false,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.247708,
+          "lon": 22.55408,
+          "precision": "unknown",
+          "address": "Lublin (lokalizacja nieznana)",
+          "loc_raw": "Puławy - 13 listopada 2026",
+          "date_iso": "2026-11-13",
+          "date_label": "13 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": true,
+          "price_trend": "down",
+          "previous_price": 50000,
+          "price_changed_at": "2026-11-30",
+          "price_history": [
+            50000,
+            49000
+          ],
+          "first_seen": "2026-11-10",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        },
+        {
+          "id": "1108297611",
+          "url": "https://www.olx.pl/d/oferta/garaz-na-sprzedaz-CID3-ID1d0iPW.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Garaż na sprzedaż",
+          "price": 100000,
+          "negotiable": false,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.247708,
+          "lon": 22.55408,
+          "precision": "unknown",
+          "address": "Lublin (lokalizacja nieznana)",
+          "loc_raw": "Puławy - 07 listopada 2026",
+          "date_iso": "2026-11-07",
+          "date_label": "07 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": true,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            100000
+          ],
+          "first_seen": "2026-11-12",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        },
+        {
+          "id": "1091206665",
+          "url": "https://www.olx.pl/d/oferta/sprzedam-garaz-na-przedpolu-zaklady-azotowe-pulawy-CID3-ID1bQAHw.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Sprzedam garaż na przedpolu Zakłady Azotowe Pulawy",
+          "price": 41500,
+          "negotiable": false,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.247708,
+          "lon": 22.55408,
+          "precision": "unknown",
+          "address": "Lublin (lokalizacja nieznana)",
+          "loc_raw": "Puławy - 01 listopada 2026",
+          "date_iso": "2026-11-01",
+          "date_label": "01 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": true,
+          "price_trend": "down",
+          "previous_price": 42000,
+          "price_changed_at": "2026-11-22",
+          "price_history": [
+            42000,
+            41500
+          ],
+          "first_seen": "2026-11-10",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        },
+        {
+          "id": "1070723487",
+          "url": "https://www.olx.pl/d/oferta/garaz-parczew-wlodawska-CID3-ID1asE5F.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "GARAŻ - PARCZEW, Włodawska",
+          "price": 57500,
+          "negotiable": true,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.247708,
+          "lon": 22.55408,
+          "precision": "unknown",
+          "address": "Lublin (lokalizacja nieznana)",
+          "loc_raw": "Parczew - Odświeżono dzisiaj o 02:59",
+          "date_iso": "2026-11-30",
+          "date_label": "odświeżono dzisiaj o 02:59",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": true,
+          "price_trend": "down",
+          "previous_price": 59000,
+          "price_changed_at": "2026-11-30",
+          "price_history": [
+            59000,
+            57500
+          ],
+          "first_seen": "2026-11-10",
+          "is_new": false,
+          "last_refreshed_at": "2026-11-30",
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": true
         },
         {
           "id": "1115576600",
@@ -1292,238 +1715,6 @@
           "last_refreshed_at": null,
           "active": false,
           "last_seen": "2026-11-27",
-          "refreshed_recently": false
-        },
-        {
-          "id": "1114482374",
-          "url": "https://www.olx.pl/d/oferta/sprzedam-garaz-w-pulawach-CID3-ID1dqfMa.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "sprzedam garaż w puławach",
-          "price": 65000,
-          "negotiable": false,
-          "transaction": "sprzedaz",
-          "type": "garaz",
-          "lat": 51.247708,
-          "lon": 22.55408,
-          "precision": "unknown",
-          "address": "Lublin (lokalizacja nieznana)",
-          "loc_raw": "Puławy - 24 listopada 2026",
-          "date_iso": "2026-11-24",
-          "date_label": "24 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            65000
-          ],
-          "first_seen": "2026-11-24",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": false,
-          "last_seen": "2026-11-26",
-          "refreshed_recently": false
-        },
-        {
-          "id": "1114482142",
-          "url": "https://www.olx.pl/d/oferta/sprzedam-garaz-w-pulawach-CID3-ID1dqfIq.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "sprzedam garaż w puławach",
-          "price": 65000,
-          "negotiable": false,
-          "transaction": "sprzedaz",
-          "type": "garaz",
-          "lat": 51.247708,
-          "lon": 22.55408,
-          "precision": "unknown",
-          "address": "Lublin (lokalizacja nieznana)",
-          "loc_raw": "Puławy - 24 listopada 2026",
-          "date_iso": "2026-11-24",
-          "date_label": "24 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            65000
-          ],
-          "first_seen": "2026-11-24",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": false,
-          "last_seen": "2026-11-26",
-          "refreshed_recently": false
-        },
-        {
-          "id": "1090690096",
-          "url": "https://www.olx.pl/d/oferta/sprzedam-garaz-przy-zakladach-azotowych-pulawy-CID3-ID1bOqjK.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Sprzedam garaż przy Zakładach Azotowych Puławy",
-          "price": 50000,
-          "negotiable": false,
-          "transaction": "sprzedaz",
-          "type": "garaz",
-          "lat": 51.247708,
-          "lon": 22.55408,
-          "precision": "unknown",
-          "address": "Lublin (lokalizacja nieznana)",
-          "loc_raw": "Puławy - 13 listopada 2026",
-          "date_iso": "2026-11-13",
-          "date_label": "13 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            50000
-          ],
-          "first_seen": "2026-11-10",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": false,
-          "last_seen": "2026-11-26",
-          "refreshed_recently": false
-        },
-        {
-          "id": "1108297611",
-          "url": "https://www.olx.pl/d/oferta/garaz-na-sprzedaz-CID3-ID1d0iPW.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Garaż na sprzedaż",
-          "price": 100000,
-          "negotiable": false,
-          "transaction": "sprzedaz",
-          "type": "garaz",
-          "lat": 51.247708,
-          "lon": 22.55408,
-          "precision": "unknown",
-          "address": "Lublin (lokalizacja nieznana)",
-          "loc_raw": "Puławy - 07 listopada 2026",
-          "date_iso": "2026-11-07",
-          "date_label": "07 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            100000
-          ],
-          "first_seen": "2026-11-12",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": false,
-          "last_seen": "2026-11-26",
-          "refreshed_recently": false
-        },
-        {
-          "id": "1091206665",
-          "url": "https://www.olx.pl/d/oferta/sprzedam-garaz-na-przedpolu-zaklady-azotowe-pulawy-CID3-ID1bQAHw.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Sprzedam garaż na przedpolu Zakłady Azotowe Pulawy",
-          "price": 41500,
-          "negotiable": false,
-          "transaction": "sprzedaz",
-          "type": "garaz",
-          "lat": 51.247708,
-          "lon": 22.55408,
-          "precision": "unknown",
-          "address": "Lublin (lokalizacja nieznana)",
-          "loc_raw": "Puławy - 01 listopada 2026",
-          "date_iso": "2026-11-01",
-          "date_label": "01 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": "down",
-          "previous_price": 42000,
-          "price_changed_at": "2026-11-22",
-          "price_history": [
-            42000,
-            41500
-          ],
-          "first_seen": "2026-11-10",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": false,
-          "last_seen": "2026-11-26",
-          "refreshed_recently": false
-        },
-        {
-          "id": "1070723487",
-          "url": "https://www.olx.pl/d/oferta/garaz-parczew-wlodawska-CID3-ID1asE5F.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "GARAŻ - PARCZEW, Włodawska",
-          "price": 59000,
-          "negotiable": true,
-          "transaction": "sprzedaz",
-          "type": "garaz",
-          "lat": 51.247708,
-          "lon": 22.55408,
-          "precision": "unknown",
-          "address": "Lublin (lokalizacja nieznana)",
-          "loc_raw": "Parczew - Odświeżono dnia 20 listopada 2026",
-          "date_iso": "2026-11-20",
-          "date_label": "Odświeżono dnia 20 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            59000
-          ],
-          "first_seen": "2026-11-10",
-          "is_new": false,
-          "last_refreshed_at": "2026-11-20",
-          "active": false,
-          "last_seen": "2026-11-26",
-          "refreshed_recently": false
-        },
-        {
-          "id": "1104842475",
-          "url": "https://www.olx.pl/d/oferta/garaz-do-wynajecia-wygodne-manewrowanie-CID3-ID1cLNZW.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "GARAŻ DO WYNAJĘCIA – wygodne manewrowanie!",
-          "price": 499,
-          "negotiable": true,
-          "transaction": "wynajem",
-          "type": "garaz",
-          "lat": 51.247708,
-          "lon": 22.55408,
-          "precision": "unknown",
-          "address": "Lublin (lokalizacja nieznana)",
-          "loc_raw": "Puławy - 25 listopada 2026",
-          "date_iso": "2026-11-25",
-          "date_label": "25 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "price_history": [
-            499
-          ],
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "first_seen": "2026-11-26",
-          "is_new": false,
-          "reactivated": false,
-          "last_refreshed_at": null,
-          "active": false,
-          "last_seen": "2026-11-26",
           "refreshed_recently": false
         },
         {
@@ -1794,48 +1985,42 @@
     },
     {
       "coords": {
-        "lat": 51.257,
-        "lon": 22.543
+        "lat": 51.27,
+        "lon": 22.542
       },
-      "address": "Ludomira Michała Rogowskiego 9",
+      "address": "Melomanów",
       "offers": [
         {
-          "id": "1103452519",
-          "url": "https://www.olx.pl/d/oferta/sprzedam-garaz-czechow-rogowskiego-9-CID3-ID1cFYph.html?search_reason=search%7Corganic",
+          "id": "1115711125",
+          "url": "https://www.olx.pl/d/oferta/garaz-pod-budynkiem-do-wynajecia-lublin-czechow-melomanow-CID3-ID1dwpqJ.html?search_reason=search%7Corganic",
           "source": "olx",
-          "title": "Sprzedam garaż Czechów Rogowskiego 9",
-          "price": 122000,
+          "title": "garaz pod budynkiem do wynajecia  Lublin czechow melomanow",
+          "price": 490,
           "negotiable": true,
-          "transaction": "sprzedaz",
+          "transaction": "wynajem",
           "type": "garaz",
-          "lat": 51.256979,
-          "lon": 22.54299,
-          "precision": "exact",
-          "address": "Ludomira Michała Rogowskiego 9",
-          "loc_raw": "Lublin - Odświeżono dnia 23 listopada 2026",
-          "date_iso": "2026-11-23",
-          "date_label": "Odświeżono dnia 23 listopada 2026",
+          "lat": 51.269988,
+          "lon": 22.542008,
+          "precision": "street",
+          "address": "Melomanów",
+          "loc_raw": "Lublin - 29 listopada 2026",
+          "date_iso": "2026-11-29",
+          "date_label": "29 listopada 2026",
           "area_m2": null,
           "price_per_m2": null,
           "promoted": false,
           "reactivated": false,
-          "price_trend": "down",
-          "previous_price": 123000,
-          "price_changed_at": "2026-11-27",
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
           "price_history": [
-            145000,
-            140000,
-            135000,
-            130000,
-            125000,
-            123000,
-            122000
+            490
           ],
-          "first_seen": "2026-10-08",
+          "first_seen": "2026-11-29",
           "is_new": false,
-          "last_refreshed_at": "2026-11-23",
+          "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -1877,7 +2062,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         },
         {
@@ -1955,259 +2140,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.2361,
-        "lon": 22.5278
-      },
-      "address": "Pana Balcera 8F",
-      "offers": [
-        {
-          "id": "1115274901",
-          "url": "https://www.olx.pl/d/oferta/garaz-na-wynajem-wysoki-3-5-m-mozliwosc-antresoli-lublin-lsm-ul-pana-balcera-8f-CID3-ID1dtzVR.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Garaż na wynajem – wysoki 3,5 m | Możliwość antresoli | Lublin, LSM, ul. Pana Balcera 8F",
-          "price": 500,
-          "negotiable": true,
-          "transaction": "wynajem",
-          "type": "garaz",
-          "lat": 51.236127,
-          "lon": 22.527807,
-          "precision": "exact",
-          "address": "Pana Balcera 8F",
-          "loc_raw": "Lublin - 27 listopada 2026",
-          "date_iso": "2026-11-27",
-          "date_label": "27 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            500
-          ],
-          "first_seen": "2026-11-28",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.26,
-        "lon": 22.5399
-      },
-      "address": "Jana Kiepury 20",
-      "offers": [
-        {
-          "id": "1112552932",
-          "url": "https://www.olx.pl/d/oferta/garaz-ul-kiepury-20-CID3-ID1di9Q8.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Garaż ul. Kiepury 20",
-          "price": 115000,
-          "negotiable": false,
-          "transaction": "sprzedaz",
-          "type": "garaz",
-          "lat": 51.260013,
-          "lon": 22.539928,
-          "precision": "exact",
-          "address": "Jana Kiepury 20",
-          "loc_raw": "Lublin - 16 listopada 2026",
-          "date_iso": "2026-11-16",
-          "date_label": "16 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            115000
-          ],
-          "first_seen": "2026-11-17",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.2604,
-        "lon": 22.5048
-      },
-      "address": "Warszawska",
-      "offers": [
-        {
-          "id": "1095693758",
-          "url": "https://www.otodom.pl/oferta/garaz-rogatka-warszawska-sikorskiego-3-ID4CTFq",
-          "source": "otodom",
-          "title": "Garaż Rogatka Warszawska Sikorskiego 3",
-          "price": 99500,
-          "negotiable": false,
-          "transaction": "sprzedaz",
-          "type": "garaz",
-          "lat": 51.260401,
-          "lon": 22.504814,
-          "precision": "street",
-          "address": "Warszawska",
-          "loc_raw": "Lublin - 26 listopada 2026",
-          "date_iso": "2026-11-26",
-          "date_label": "26 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            99500
-          ],
-          "first_seen": "2026-11-26",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.1996,
-        "lon": 22.5444
-      },
-      "address": "Jacka Woronieckiego 5",
-      "offers": [
-        {
-          "id": "1105735889",
-          "url": "https://www.olx.pl/d/oferta/sprzedam-duzy-garaz-23m2-woronieckiego-5-faktura-vat-CID3-ID1cPypP.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Sprzedam duży garaż 23m2  Woronieckiego 5 Faktura Vat",
-          "price": 166500,
-          "negotiable": true,
-          "transaction": "sprzedaz",
-          "type": "garaz",
-          "lat": 51.199615,
-          "lon": 22.544439,
-          "precision": "exact",
-          "address": "Jacka Woronieckiego 5",
-          "loc_raw": "Lublin - 18 listopada 2026",
-          "date_iso": "2026-11-18",
-          "date_label": "18 listopada 2026",
-          "area_m2": 23.0,
-          "price_per_m2": 7239,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            166500
-          ],
-          "first_seen": "2026-10-18",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.2713,
-        "lon": 22.5283
-      },
-      "address": "Wędrowna 1",
-      "offers": [
-        {
-          "id": "1006242452",
-          "url": "https://www.olx.pl/d/oferta/miejsce-postojowe-parkingowe-garazowe-ul-wedrowna-1-poligonowa-CID3-ID1665CY.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Miejsce postojowe, parkingowe, garażowe  ul. Wędrowna 1 / Poligonowa",
-          "price": 34900,
-          "negotiable": false,
-          "transaction": "sprzedaz",
-          "type": "miejsce_parkingowe",
-          "lat": 51.271297,
-          "lon": 22.528302,
-          "precision": "exact",
-          "address": "Wędrowna 1",
-          "loc_raw": "Lublin - 23 listopada 2026",
-          "date_iso": "2026-11-23",
-          "date_label": "23 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            34900
-          ],
-          "first_seen": "2026-07-01",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.2367,
-        "lon": 22.5281
-      },
-      "address": "Pana Balcera 6a",
-      "offers": [
-        {
-          "id": "1092550046",
-          "url": "https://www.olx.pl/d/oferta/sprzedam-miejsce-parkingowe-CID3-ID1bVeaV.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Sprzedam miejsce parkingowe",
-          "price": 36000,
-          "negotiable": false,
-          "transaction": "sprzedaz",
-          "type": "miejsce_parkingowe",
-          "lat": 51.236665,
-          "lon": 22.528052,
-          "precision": "exact",
-          "address": "Pana Balcera 6a",
-          "loc_raw": "Lublin - Odświeżono dnia 27 listopada 2026",
-          "date_iso": "2026-11-27",
-          "date_label": "Odświeżono dnia 27 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            36000
-          ],
-          "first_seen": "2026-11-28",
-          "is_new": false,
-          "last_refreshed_at": "2026-11-27",
-          "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -2250,7 +2183,329 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2361,
+        "lon": 22.5278
+      },
+      "address": "Pana Balcera 8F",
+      "offers": [
+        {
+          "id": "1115274901",
+          "url": "https://www.olx.pl/d/oferta/garaz-na-wynajem-wysoki-3-5-m-mozliwosc-antresoli-lublin-lsm-ul-pana-balcera-8f-CID3-ID1dtzVR.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Garaż na wynajem – wysoki 3,5 m | Możliwość antresoli | Lublin, LSM, ul. Pana Balcera 8F",
+          "price": 500,
+          "negotiable": true,
+          "transaction": "wynajem",
+          "type": "garaz",
+          "lat": 51.236127,
+          "lon": 22.527807,
+          "precision": "exact",
+          "address": "Pana Balcera 8F",
+          "loc_raw": "Lublin - 27 listopada 2026",
+          "date_iso": "2026-11-27",
+          "date_label": "27 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            500
+          ],
+          "first_seen": "2026-11-28",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.26,
+        "lon": 22.5399
+      },
+      "address": "Jana Kiepury 20",
+      "offers": [
+        {
+          "id": "1112552932",
+          "url": "https://www.olx.pl/d/oferta/garaz-ul-kiepury-20-CID3-ID1di9Q8.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Garaż ul. Kiepury 20",
+          "price": 115000,
+          "negotiable": false,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.260013,
+          "lon": 22.539928,
+          "precision": "exact",
+          "address": "Jana Kiepury 20",
+          "loc_raw": "Lublin - 16 listopada 2026",
+          "date_iso": "2026-11-16",
+          "date_label": "16 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            115000
+          ],
+          "first_seen": "2026-11-17",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.1996,
+        "lon": 22.5444
+      },
+      "address": "Jacka Woronieckiego 5",
+      "offers": [
+        {
+          "id": "1105735889",
+          "url": "https://www.olx.pl/d/oferta/sprzedam-duzy-garaz-23m2-woronieckiego-5-faktura-vat-CID3-ID1cPypP.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Sprzedam duży garaż 23m2  Woronieckiego 5 Faktura Vat",
+          "price": 166500,
+          "negotiable": true,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.199615,
+          "lon": 22.544439,
+          "precision": "exact",
+          "address": "Jacka Woronieckiego 5",
+          "loc_raw": "Lublin - 18 listopada 2026",
+          "date_iso": "2026-11-18",
+          "date_label": "18 listopada 2026",
+          "area_m2": 23.0,
+          "price_per_m2": 7239,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            166500
+          ],
+          "first_seen": "2026-10-18",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2713,
+        "lon": 22.5283
+      },
+      "address": "Wędrowna 1",
+      "offers": [
+        {
+          "id": "1006242452",
+          "url": "https://www.olx.pl/d/oferta/miejsce-postojowe-parkingowe-garazowe-ul-wedrowna-1-poligonowa-CID3-ID1665CY.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Miejsce postojowe, parkingowe, garażowe  ul. Wędrowna 1 / Poligonowa",
+          "price": 34900,
+          "negotiable": false,
+          "transaction": "sprzedaz",
+          "type": "miejsce_parkingowe",
+          "lat": 51.271297,
+          "lon": 22.528302,
+          "precision": "exact",
+          "address": "Wędrowna 1",
+          "loc_raw": "Lublin - 23 listopada 2026",
+          "date_iso": "2026-11-23",
+          "date_label": "23 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            34900
+          ],
+          "first_seen": "2026-07-01",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2604,
+        "lon": 22.5048
+      },
+      "address": "Warszawska",
+      "offers": [
+        {
+          "id": "1095693758",
+          "url": "https://www.otodom.pl/oferta/garaz-rogatka-warszawska-sikorskiego-3-ID4CTFq",
+          "source": "otodom",
+          "title": "Garaż Rogatka Warszawska Sikorskiego 3",
+          "price": 99500,
+          "negotiable": false,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.260401,
+          "lon": 22.504814,
+          "precision": "street",
+          "address": "Warszawska",
+          "loc_raw": "Lublin - 26 listopada 2026",
+          "date_iso": "2026-11-26",
+          "date_label": "26 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            99500
+          ],
+          "first_seen": "2026-11-26",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2462,
+        "lon": 22.5212
+      },
+      "address": "Balladyny",
+      "offers": [
+        {
+          "id": "1107259279",
+          "url": "https://www.olx.pl/d/oferta/wynajme-garaz-na-balladyny-lsm-CID3-ID1cWVID.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "wynajmę garaż na Balladyny LSM",
+          "price": 530,
+          "negotiable": false,
+          "transaction": "wynajem",
+          "type": "garaz",
+          "lat": 51.246203,
+          "lon": 22.521234,
+          "precision": "street",
+          "address": "Balladyny",
+          "loc_raw": "Lublin - 24 listopada 2026",
+          "date_iso": "2026-11-24",
+          "date_label": "24 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": "down",
+          "previous_price": 560,
+          "price_changed_at": "2026-11-25",
+          "price_history": [
+            600,
+            580,
+            560,
+            530
+          ],
+          "first_seen": "2026-10-23",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        },
+        {
+          "id": "1111419132",
+          "url": "https://www.olx.pl/d/oferta/garaz-murowany-ul-balladyny-kanal-kw-prad-brama-wisniowski-CID3-ID1ddoT2.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Garaż murowany - ul. Balladyny: kanał, KW, prąd, brama Wiśniowski",
+          "price": 124000,
+          "negotiable": true,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.246203,
+          "lon": 22.521234,
+          "precision": "street",
+          "address": "Balladyny",
+          "loc_raw": "Lublin - 11 listopada 2026",
+          "date_iso": "2026-11-11",
+          "date_label": "11 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            124000
+          ],
+          "first_seen": "2026-11-11",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        },
+        {
+          "id": "1081847203",
+          "url": "https://www.olx.pl/d/oferta/sprzedam-garaz-balladyny-os-slowackiego-CID3-ID1bdjSr.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Sprzedam garaż Balladyny os. Słowackiego",
+          "price": 125000,
+          "negotiable": true,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.246203,
+          "lon": 22.521234,
+          "precision": "street",
+          "address": "Balladyny",
+          "loc_raw": "Lublin - Odświeżono dnia 03 października 2026",
+          "date_iso": "2026-10-03",
+          "date_label": "Odświeżono dnia 03 października 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": "down",
+          "previous_price": 130000,
+          "price_changed_at": "2026-07-07",
+          "price_history": [
+            130000,
+            125000
+          ],
+          "first_seen": "2026-07-01",
+          "is_new": false,
+          "last_refreshed_at": "2026-10-03",
+          "active": false,
+          "last_seen": "2026-11-03",
           "refreshed_recently": false
         }
       ]
@@ -2292,7 +2547,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         },
         {
@@ -2314,7 +2569,7 @@
           "area_m2": null,
           "price_per_m2": null,
           "promoted": false,
-          "reactivated": false,
+          "reactivated": true,
           "price_trend": null,
           "previous_price": null,
           "price_changed_at": null,
@@ -2324,71 +2579,35 @@
           "first_seen": "2026-11-22",
           "is_new": false,
           "last_refreshed_at": null,
-          "active": false,
-          "last_seen": "2026-11-26",
+          "active": true,
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
     },
     {
       "coords": {
-        "lat": 51.2462,
-        "lon": 22.5212
+        "lat": 51.2367,
+        "lon": 22.5281
       },
-      "address": "Balladyny",
+      "address": "Pana Balcera 6a",
       "offers": [
         {
-          "id": "1107259279",
-          "url": "https://www.olx.pl/d/oferta/wynajme-garaz-na-balladyny-lsm-CID3-ID1cWVID.html?search_reason=search%7Corganic",
+          "id": "1092550046",
+          "url": "https://www.olx.pl/d/oferta/sprzedam-miejsce-parkingowe-CID3-ID1bVeaV.html?search_reason=search%7Corganic",
           "source": "olx",
-          "title": "wynajmę garaż na Balladyny LSM",
-          "price": 530,
+          "title": "Sprzedam miejsce parkingowe",
+          "price": 36000,
           "negotiable": false,
-          "transaction": "wynajem",
-          "type": "garaz",
-          "lat": 51.246203,
-          "lon": 22.521234,
-          "precision": "street",
-          "address": "Balladyny",
-          "loc_raw": "Lublin - 24 listopada 2026",
-          "date_iso": "2026-11-24",
-          "date_label": "24 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": true,
-          "price_trend": "down",
-          "previous_price": 560,
-          "price_changed_at": "2026-11-25",
-          "price_history": [
-            600,
-            580,
-            560,
-            530
-          ],
-          "first_seen": "2026-10-23",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        },
-        {
-          "id": "1111419132",
-          "url": "https://www.olx.pl/d/oferta/garaz-murowany-ul-balladyny-kanal-kw-prad-brama-wisniowski-CID3-ID1ddoT2.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Garaż murowany - ul. Balladyny: kanał, KW, prąd, brama Wiśniowski",
-          "price": 124000,
-          "negotiable": true,
           "transaction": "sprzedaz",
-          "type": "garaz",
-          "lat": 51.246203,
-          "lon": 22.521234,
-          "precision": "street",
-          "address": "Balladyny",
-          "loc_raw": "Lublin - 11 listopada 2026",
-          "date_iso": "2026-11-11",
-          "date_label": "11 listopada 2026",
+          "type": "miejsce_parkingowe",
+          "lat": 51.236665,
+          "lon": 22.528052,
+          "precision": "exact",
+          "address": "Pana Balcera 6a",
+          "loc_raw": "Lublin - Odświeżono dnia 27 listopada 2026",
+          "date_iso": "2026-11-27",
+          "date_label": "Odświeżono dnia 27 listopada 2026",
           "area_m2": null,
           "price_per_m2": null,
           "promoted": false,
@@ -2397,80 +2616,13 @@
           "previous_price": null,
           "price_changed_at": null,
           "price_history": [
-            124000
+            36000
           ],
-          "first_seen": "2026-11-11",
+          "first_seen": "2026-11-28",
           "is_new": false,
-          "last_refreshed_at": null,
+          "last_refreshed_at": "2026-11-27",
           "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        },
-        {
-          "id": "1081847203",
-          "url": "https://www.olx.pl/d/oferta/sprzedam-garaz-balladyny-os-slowackiego-CID3-ID1bdjSr.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Sprzedam garaż Balladyny os. Słowackiego",
-          "price": 125000,
-          "negotiable": true,
-          "transaction": "sprzedaz",
-          "type": "garaz",
-          "lat": 51.246203,
-          "lon": 22.521234,
-          "precision": "street",
-          "address": "Balladyny",
-          "loc_raw": "Lublin - Odświeżono dnia 03 października 2026",
-          "date_iso": "2026-10-03",
-          "date_label": "Odświeżono dnia 03 października 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": "down",
-          "previous_price": 130000,
-          "price_changed_at": "2026-07-07",
-          "price_history": [
-            130000,
-            125000
-          ],
-          "first_seen": "2026-07-01",
-          "is_new": false,
-          "last_refreshed_at": "2026-10-03",
-          "active": false,
-          "last_seen": "2026-11-03",
-          "refreshed_recently": false
-        },
-        {
-          "id": "1109045616",
-          "url": "https://www.olx.pl/d/oferta/wynajme-garaz-na-lsm-CID3-ID1d3rqv.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Wynajmę garaż na LSM",
-          "price": 200,
-          "negotiable": false,
-          "transaction": "wynajem",
-          "type": "garaz",
-          "lat": 51.246203,
-          "lon": 22.521234,
-          "precision": "street",
-          "address": "Balladyny",
-          "loc_raw": "Lublin - Dzisiaj o 16:45",
-          "date_iso": "2026-10-31",
-          "date_label": "dzisiaj o 16:45",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "price_history": [
-            200
-          ],
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "first_seen": "2026-10-31",
-          "is_new": false,
-          "reactivated": false,
-          "last_refreshed_at": null,
-          "active": false,
-          "last_seen": "2026-10-31",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -2512,7 +2664,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -2543,7 +2695,7 @@
           "area_m2": 16.2,
           "price_per_m2": null,
           "promoted": false,
-          "reactivated": true,
+          "reactivated": false,
           "price_trend": null,
           "previous_price": null,
           "price_changed_at": null,
@@ -2554,7 +2706,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -2599,7 +2751,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -2647,49 +2799,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.2224,
-        "lon": 22.4857
-      },
-      "address": "Koralowa",
-      "offers": [
-        {
-          "id": "1111823869",
-          "url": "https://www.olx.pl/d/oferta/wynajme-miejsce-postojowe-w-garazu-podziemnym-ul-koralowa-lublin-CID3-ID1df6b3.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Wynajmę miejsce postojowe w garażu podziemnym ul. Koralowa Lublin",
-          "price": 400,
-          "negotiable": false,
-          "transaction": "wynajem",
-          "type": "miejsce_parkingowe",
-          "lat": 51.222439,
-          "lon": 22.485737,
-          "precision": "street",
-          "address": "Koralowa",
-          "loc_raw": "Lublin - 13 listopada 2026",
-          "date_iso": "2026-11-13",
-          "date_label": "13 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            400
-          ],
-          "first_seen": "2026-11-13",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -2732,7 +2842,7 @@
           "is_new": false,
           "last_refreshed_at": "2026-11-18",
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         },
         {
@@ -2765,7 +2875,284 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2224,
+        "lon": 22.4857
+      },
+      "address": "Koralowa",
+      "offers": [
+        {
+          "id": "1111823869",
+          "url": "https://www.olx.pl/d/oferta/wynajme-miejsce-postojowe-w-garazu-podziemnym-ul-koralowa-lublin-CID3-ID1df6b3.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Wynajmę miejsce postojowe w garażu podziemnym ul. Koralowa Lublin",
+          "price": 400,
+          "negotiable": false,
+          "transaction": "wynajem",
+          "type": "miejsce_parkingowe",
+          "lat": 51.222439,
+          "lon": 22.485737,
+          "precision": "street",
+          "address": "Koralowa",
+          "loc_raw": "Lublin - 13 listopada 2026",
+          "date_iso": "2026-11-13",
+          "date_label": "13 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            400
+          ],
+          "first_seen": "2026-11-13",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2726,
+        "lon": 22.5808
+      },
+      "address": "Cyprysowa",
+      "offers": [
+        {
+          "id": "1103739592",
+          "url": "https://www.olx.pl/d/oferta/wynajme-garaz-magazyn-17-m-prad-CID3-ID1cHb5u.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Wynajmę garaż, magazyn 17 m prąd",
+          "price": 500,
+          "negotiable": false,
+          "transaction": "wynajem",
+          "type": "garaz",
+          "lat": 51.272582,
+          "lon": 22.580824,
+          "precision": "street",
+          "address": "Cyprysowa",
+          "loc_raw": "Lublin - 03 listopada 2026",
+          "date_iso": "2026-11-03",
+          "date_label": "03 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            500
+          ],
+          "first_seen": "2026-11-03",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2685,
+        "lon": 22.5423
+      },
+      "address": "Operowa 10",
+      "offers": [
+        {
+          "id": "1112084032",
+          "url": "https://www.olx.pl/d/oferta/wynajme-garaz-16-m2-operowa-10-lublin-CID3-ID1dgbRe.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Wynajmę garaż, 16 m2, Operowa 10, Lublin",
+          "price": 500,
+          "negotiable": false,
+          "transaction": "wynajem",
+          "type": "garaz",
+          "lat": 51.268474,
+          "lon": 22.542341,
+          "precision": "exact",
+          "address": "Operowa 10",
+          "loc_raw": "Lublin - 14 listopada 2026",
+          "date_iso": "2026-11-14",
+          "date_label": "14 listopada 2026",
+          "area_m2": 16.0,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            500
+          ],
+          "first_seen": "2026-11-14",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2306,
+        "lon": 22.5382
+      },
+      "address": "Wigilijna",
+      "offers": [
+        {
+          "id": "1104958080",
+          "url": "https://www.olx.pl/d/oferta/garaz-17-m-lsm-ul-wigilijna-pelna-wlasnosc-kw-podwojna-brama-CID3-ID1cMi4v.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "GARAŻ 17 m² LSM, ul. Wigilijna – pełna własność (KW), podwójna brama!",
+          "price": 133900,
+          "negotiable": true,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.230627,
+          "lon": 22.538248,
+          "precision": "street",
+          "address": "Wigilijna",
+          "loc_raw": "Lublin - 14 listopada 2026",
+          "date_iso": "2026-11-14",
+          "date_label": "14 listopada 2026",
+          "area_m2": 17.0,
+          "price_per_m2": 7876,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": "down",
+          "previous_price": 138000,
+          "price_changed_at": "2026-11-21",
+          "price_history": [
+            138000,
+            133900
+          ],
+          "first_seen": "2026-10-14",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        },
+        {
+          "id": "1103688198",
+          "url": "https://www.olx.pl/d/oferta/miejsce-postojowe-wigilijna-nadbystrzycka-CID3-ID1cGXIy.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Miejsce postojowe Wigilijna/Nadbystrzycka",
+          "price": 300,
+          "negotiable": false,
+          "transaction": "wynajem",
+          "type": "miejsce_parkingowe",
+          "lat": 51.230627,
+          "lon": 22.538248,
+          "precision": "street",
+          "address": "Wigilijna",
+          "loc_raw": "Lublin - 14 listopada 2026",
+          "date_iso": "2026-11-14",
+          "date_label": "14 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            300
+          ],
+          "first_seen": "2026-10-09",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.26,
+        "lon": 22.569
+      },
+      "address": "Ludwika Hirszfelda 3",
+      "offers": [
+        {
+          "id": "1101541617",
+          "url": "https://www.olx.pl/d/oferta/hirszfelda-3-miejsce-postojowe-budynek-blisko-um-CID3-ID1cxXih.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Hirszfelda 3 -miejsce postojowe budynek blisko UM.",
+          "price": 85000,
+          "negotiable": true,
+          "transaction": "sprzedaz",
+          "type": "miejsce_parkingowe",
+          "lat": 51.259952,
+          "lon": 22.569007,
+          "precision": "exact",
+          "address": "Ludwika Hirszfelda 3",
+          "loc_raw": "Lublin - 08 listopada 2026",
+          "date_iso": "2026-11-08",
+          "date_label": "08 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            85000
+          ],
+          "first_seen": "2026-09-29",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        },
+        {
+          "id": "1102743036",
+          "url": "https://www.olx.pl/d/oferta/miejsce-parkingowe-w-garazu-ul-hirszfelda-3-CID3-ID1cCZQ0.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Miejsce parkingowe w garażu ul. Hirszfelda 3",
+          "price": 280,
+          "negotiable": false,
+          "transaction": "wynajem",
+          "type": "miejsce_parkingowe",
+          "lat": 51.259952,
+          "lon": 22.569007,
+          "precision": "exact",
+          "address": "Ludwika Hirszfelda 3",
+          "loc_raw": "Lublin - 05 października 2026",
+          "date_iso": "2026-10-05",
+          "date_label": "05 października 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            280
+          ],
+          "first_seen": "2026-10-05",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": false,
+          "last_seen": "2026-11-03",
           "refreshed_recently": false
         }
       ]
@@ -2807,7 +3194,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         },
         {
@@ -2877,274 +3264,6 @@
           "active": false,
           "last_seen": "2026-11-01",
           "refreshed_recently": false
-        },
-        {
-          "id": "1102134679",
-          "url": "https://www.olx.pl/d/oferta/duzy-garaz-podziemny-36m2-czechow-wynajem-CID3-ID1cArzN.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Duży garaż podziemny _ 36m2 _ Czechów _ wynajem",
-          "price": 900,
-          "negotiable": false,
-          "transaction": "wynajem",
-          "type": "garaz",
-          "lat": 51.274216,
-          "lon": 22.542708,
-          "precision": "district",
-          "address": "Czechów",
-          "loc_raw": "Lublin - 01 października 2026",
-          "date_iso": "2026-10-01",
-          "date_label": "01 października 2026",
-          "area_m2": 36.0,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            900
-          ],
-          "first_seen": "2026-10-02",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": false,
-          "last_seen": "2026-10-31",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.2726,
-        "lon": 22.5808
-      },
-      "address": "Cyprysowa",
-      "offers": [
-        {
-          "id": "1103739592",
-          "url": "https://www.olx.pl/d/oferta/wynajme-garaz-magazyn-17-m-prad-CID3-ID1cHb5u.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Wynajmę garaż, magazyn 17 m prąd",
-          "price": 500,
-          "negotiable": false,
-          "transaction": "wynajem",
-          "type": "garaz",
-          "lat": 51.272582,
-          "lon": 22.580824,
-          "precision": "street",
-          "address": "Cyprysowa",
-          "loc_raw": "Lublin - 03 listopada 2026",
-          "date_iso": "2026-11-03",
-          "date_label": "03 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            500
-          ],
-          "first_seen": "2026-11-03",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.2685,
-        "lon": 22.5423
-      },
-      "address": "Operowa 10",
-      "offers": [
-        {
-          "id": "1112084032",
-          "url": "https://www.olx.pl/d/oferta/wynajme-garaz-16-m2-operowa-10-lublin-CID3-ID1dgbRe.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Wynajmę garaż, 16 m2, Operowa 10, Lublin",
-          "price": 500,
-          "negotiable": false,
-          "transaction": "wynajem",
-          "type": "garaz",
-          "lat": 51.268474,
-          "lon": 22.542341,
-          "precision": "exact",
-          "address": "Operowa 10",
-          "loc_raw": "Lublin - 14 listopada 2026",
-          "date_iso": "2026-11-14",
-          "date_label": "14 listopada 2026",
-          "area_m2": 16.0,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            500
-          ],
-          "first_seen": "2026-11-14",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.2306,
-        "lon": 22.5382
-      },
-      "address": "Wigilijna",
-      "offers": [
-        {
-          "id": "1104958080",
-          "url": "https://www.olx.pl/d/oferta/garaz-17-m-lsm-ul-wigilijna-pelna-wlasnosc-kw-podwojna-brama-CID3-ID1cMi4v.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "GARAŻ 17 m² LSM, ul. Wigilijna – pełna własność (KW), podwójna brama!",
-          "price": 133900,
-          "negotiable": true,
-          "transaction": "sprzedaz",
-          "type": "garaz",
-          "lat": 51.230627,
-          "lon": 22.538248,
-          "precision": "street",
-          "address": "Wigilijna",
-          "loc_raw": "Lublin - 14 listopada 2026",
-          "date_iso": "2026-11-14",
-          "date_label": "14 listopada 2026",
-          "area_m2": 17.0,
-          "price_per_m2": 7876,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": "down",
-          "previous_price": 138000,
-          "price_changed_at": "2026-11-21",
-          "price_history": [
-            138000,
-            133900
-          ],
-          "first_seen": "2026-10-14",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        },
-        {
-          "id": "1103688198",
-          "url": "https://www.olx.pl/d/oferta/miejsce-postojowe-wigilijna-nadbystrzycka-CID3-ID1cGXIy.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Miejsce postojowe Wigilijna/Nadbystrzycka",
-          "price": 300,
-          "negotiable": false,
-          "transaction": "wynajem",
-          "type": "miejsce_parkingowe",
-          "lat": 51.230627,
-          "lon": 22.538248,
-          "precision": "street",
-          "address": "Wigilijna",
-          "loc_raw": "Lublin - 14 listopada 2026",
-          "date_iso": "2026-11-14",
-          "date_label": "14 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            300
-          ],
-          "first_seen": "2026-10-09",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.26,
-        "lon": 22.569
-      },
-      "address": "Ludwika Hirszfelda 3",
-      "offers": [
-        {
-          "id": "1101541617",
-          "url": "https://www.olx.pl/d/oferta/hirszfelda-3-miejsce-postojowe-budynek-blisko-um-CID3-ID1cxXih.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Hirszfelda 3 -miejsce postojowe budynek blisko UM.",
-          "price": 85000,
-          "negotiable": true,
-          "transaction": "sprzedaz",
-          "type": "miejsce_parkingowe",
-          "lat": 51.259952,
-          "lon": 22.569007,
-          "precision": "exact",
-          "address": "Ludwika Hirszfelda 3",
-          "loc_raw": "Lublin - 08 listopada 2026",
-          "date_iso": "2026-11-08",
-          "date_label": "08 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            85000
-          ],
-          "first_seen": "2026-09-29",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        },
-        {
-          "id": "1102743036",
-          "url": "https://www.olx.pl/d/oferta/miejsce-parkingowe-w-garazu-ul-hirszfelda-3-CID3-ID1cCZQ0.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Miejsce parkingowe w garażu ul. Hirszfelda 3",
-          "price": 280,
-          "negotiable": false,
-          "transaction": "wynajem",
-          "type": "miejsce_parkingowe",
-          "lat": 51.259952,
-          "lon": 22.569007,
-          "precision": "exact",
-          "address": "Ludwika Hirszfelda 3",
-          "loc_raw": "Lublin - 05 października 2026",
-          "date_iso": "2026-10-05",
-          "date_label": "05 października 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            280
-          ],
-          "first_seen": "2026-10-05",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": false,
-          "last_seen": "2026-11-03",
-          "refreshed_recently": false
         }
       ]
     },
@@ -3185,91 +3304,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.2664,
-        "lon": 22.5619
-      },
-      "address": "Józefa Mackiewicza 25",
-      "offers": [
-        {
-          "id": "1113448703",
-          "url": "https://www.olx.pl/d/oferta/garaz-do-wynajecia-ul-mackiewicza-25-wjazd-do-hali-garazowej-odbywa-sie-za-pomoca-pilota-garaz-posiada-wlasna-brame-w-na-kluz-cena-500-zl-CID3-ID1dlUS3.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Garaż do wynajęcia ul Mackiewicza 25,wjazd do hali garażowej odbywa się za pomocą pilota,garaż posiada własną bramę w na kluz.Cena 500 zł",
-          "price": 500,
-          "negotiable": false,
-          "transaction": "wynajem",
-          "type": "garaz",
-          "lat": 51.266377,
-          "lon": 22.561927,
-          "precision": "exact",
-          "address": "Józefa Mackiewicza 25",
-          "loc_raw": "Lublin - 19 listopada 2026",
-          "date_iso": "2026-11-19",
-          "date_label": "19 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            500
-          ],
-          "first_seen": "2026-11-19",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.2521,
-        "lon": 22.5383
-      },
-      "address": "Klemensa Junoszy",
-      "offers": [
-        {
-          "id": "1114616326",
-          "url": "https://www.olx.pl/d/oferta/miejsce-postojowe-w-garazu-dwustanowiskowym-w-centrum-lublina-CID3-ID1dqOCG.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Miejsce postojowe w garażu dwustanowiskowym w centrum Lublina",
-          "price": 55000,
-          "negotiable": false,
-          "transaction": "sprzedaz",
-          "type": "miejsce_parkingowe",
-          "lat": 51.252097,
-          "lon": 22.538318,
-          "precision": "street",
-          "address": "Klemensa Junoszy",
-          "loc_raw": "Lublin - 25 listopada 2026",
-          "date_iso": "2026-11-25",
-          "date_label": "25 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            55000
-          ],
-          "first_seen": "2026-11-25",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -3312,7 +3347,49 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2521,
+        "lon": 22.5383
+      },
+      "address": "Klemensa Junoszy",
+      "offers": [
+        {
+          "id": "1114616326",
+          "url": "https://www.olx.pl/d/oferta/miejsce-postojowe-w-garazu-dwustanowiskowym-w-centrum-lublina-CID3-ID1dqOCG.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Miejsce postojowe w garażu dwustanowiskowym w centrum Lublina",
+          "price": 55000,
+          "negotiable": false,
+          "transaction": "sprzedaz",
+          "type": "miejsce_parkingowe",
+          "lat": 51.252097,
+          "lon": 22.538318,
+          "precision": "street",
+          "address": "Klemensa Junoszy",
+          "loc_raw": "Lublin - 25 listopada 2026",
+          "date_iso": "2026-11-25",
+          "date_label": "25 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            55000
+          ],
+          "first_seen": "2026-11-25",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -3355,7 +3432,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -3397,7 +3474,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -3439,7 +3516,49 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2664,
+        "lon": 22.5619
+      },
+      "address": "Józefa Mackiewicza 25",
+      "offers": [
+        {
+          "id": "1113448703",
+          "url": "https://www.olx.pl/d/oferta/garaz-do-wynajecia-ul-mackiewicza-25-wjazd-do-hali-garazowej-odbywa-sie-za-pomoca-pilota-garaz-posiada-wlasna-brame-w-na-kluz-cena-500-zl-CID3-ID1dlUS3.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Garaż do wynajęcia ul Mackiewicza 25,wjazd do hali garażowej odbywa się za pomocą pilota,garaż posiada własną bramę w na kluz.Cena 500 zł",
+          "price": 500,
+          "negotiable": false,
+          "transaction": "wynajem",
+          "type": "garaz",
+          "lat": 51.266377,
+          "lon": 22.561927,
+          "precision": "exact",
+          "address": "Józefa Mackiewicza 25",
+          "loc_raw": "Lublin - 19 listopada 2026",
+          "date_iso": "2026-11-19",
+          "date_label": "19 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            500
+          ],
+          "first_seen": "2026-11-19",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -3481,7 +3600,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -3523,7 +3642,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         },
         {
@@ -3556,7 +3675,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         },
         {
@@ -3589,7 +3708,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -3631,7 +3750,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -3673,7 +3792,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -3725,7 +3844,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -3767,7 +3886,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -3809,7 +3928,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -3853,7 +3972,49 @@
           "is_new": false,
           "last_refreshed_at": "2026-10-24",
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2523,
+        "lon": 22.5254
+      },
+      "address": "Żołnierska 3",
+      "offers": [
+        {
+          "id": "1085856871",
+          "url": "https://www.olx.pl/d/oferta/miejsce-postojowe-zolnierska-3-CID3-ID1bu8Yw.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Miejsce postojowe Żołnierska 3",
+          "price": 400,
+          "negotiable": false,
+          "transaction": "wynajem",
+          "type": "miejsce_parkingowe",
+          "lat": 51.25228,
+          "lon": 22.525367,
+          "precision": "exact",
+          "address": "Żołnierska 3",
+          "loc_raw": "Lublin - Odświeżono dnia 29 listopada 2026",
+          "date_iso": "2026-11-29",
+          "date_label": "Odświeżono dnia 29 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            400
+          ],
+          "first_seen": "2026-11-22",
+          "is_new": false,
+          "last_refreshed_at": "2026-11-29",
+          "active": true,
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -3896,49 +4057,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.2574,
-        "lon": 22.5403
-      },
-      "address": "Ludomira Michała Rogowskiego 5",
-      "offers": [
-        {
-          "id": "1115368914",
-          "url": "https://www.olx.pl/d/oferta/garaz-na-sprzedaz-CID3-ID1dtYpc.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "garaż na sprzedaż",
-          "price": 85000,
-          "negotiable": false,
-          "transaction": "sprzedaz",
-          "type": "garaz",
-          "lat": 51.257376,
-          "lon": 22.540348,
-          "precision": "exact",
-          "address": "Ludomira Michała Rogowskiego 5",
-          "loc_raw": "Lublin - 28 listopada 2026",
-          "date_iso": "2026-11-28",
-          "date_label": "28 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            85000
-          ],
-          "first_seen": "2026-11-28",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -3980,7 +4099,91 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2476,
+        "lon": 22.5467
+      },
+      "address": "Aleje Racławickie 10",
+      "offers": [
+        {
+          "id": "1093044381",
+          "url": "https://www.olx.pl/d/oferta/miejsce-postojowe-do-wynajecia-unia-art-residence-al-raclawickie-10-lublin-CID3-ID1bYiM5.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "miejsce postojowe do wynajęcia  Unia Art Residence Al.Racławickie 10 Lublin",
+          "price": 500,
+          "negotiable": false,
+          "transaction": "wynajem",
+          "type": "miejsce_parkingowe",
+          "lat": 51.247564,
+          "lon": 22.546656,
+          "precision": "exact",
+          "address": "Aleje Racławickie 10",
+          "loc_raw": "Lublin - Odświeżono dnia 29 listopada 2026",
+          "date_iso": "2026-11-29",
+          "date_label": "Odświeżono dnia 29 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            500
+          ],
+          "first_seen": "2026-11-23",
+          "is_new": false,
+          "last_refreshed_at": "2026-11-29",
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2574,
+        "lon": 22.5403
+      },
+      "address": "Ludomira Michała Rogowskiego 5",
+      "offers": [
+        {
+          "id": "1115368914",
+          "url": "https://www.olx.pl/d/oferta/garaz-na-sprzedaz-CID3-ID1dtYpc.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "garaż na sprzedaż",
+          "price": 85000,
+          "negotiable": false,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.257376,
+          "lon": 22.540348,
+          "precision": "exact",
+          "address": "Ludomira Michała Rogowskiego 5",
+          "loc_raw": "Lublin - 28 listopada 2026",
+          "date_iso": "2026-11-28",
+          "date_label": "28 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            85000
+          ],
+          "first_seen": "2026-11-28",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -4023,7 +4226,7 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -4065,49 +4268,334 @@
           "is_new": false,
           "last_refreshed_at": null,
           "active": true,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
     },
     {
       "coords": {
-        "lat": 51.2249,
-        "lon": 22.4938
+        "lat": 51.1972,
+        "lon": 22.584
       },
-      "address": "Kryształowa 4",
+      "address": "Sadowa",
       "offers": [
         {
-          "id": "1115448249",
-          "url": "https://www.otodom.pl/oferta/garaz-z-antresola-16-22-m-krysztalowa-4-licytacja-od-60-000-zl-ID4EbUf",
-          "source": "otodom",
-          "title": "Garaż z antresolą 16,22 m², Kryształowa 4, licytacja od 60 000 zł",
-          "price": 80400,
+          "id": "1115797805",
+          "url": "https://www.olx.pl/d/oferta/wynajem-garazu-pulawy-CID3-ID1dwLYN.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Wynajem Garażu Puławy",
+          "price": 450,
           "negotiable": false,
-          "transaction": "sprzedaz",
+          "transaction": "wynajem",
           "type": "garaz",
-          "lat": 51.224912,
-          "lon": 22.493798,
-          "precision": "exact",
-          "address": "Kryształowa 4",
-          "loc_raw": "Lublin - 28 listopada 2026",
-          "date_iso": "2026-11-28",
-          "date_label": "28 listopada 2026",
-          "area_m2": 16.22,
-          "price_per_m2": 4957,
+          "lat": 51.197222,
+          "lon": 22.584021,
+          "precision": "street",
+          "address": "Sadowa",
+          "loc_raw": "Puławy - Dzisiaj o 10:59",
+          "date_iso": "2026-11-30",
+          "date_label": "dzisiaj o 10:59",
+          "area_m2": null,
+          "price_per_m2": null,
           "promoted": false,
           "price_history": [
-            80400
+            450
           ],
           "price_trend": null,
           "previous_price": null,
           "price_changed_at": null,
-          "first_seen": "2026-11-29",
-          "is_new": false,
+          "first_seen": "2026-11-30",
+          "is_new": true,
           "reactivated": false,
           "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2392,
+        "lon": 22.5806
+      },
+      "address": "Składowa",
+      "offers": [
+        {
+          "id": "1115732412",
+          "url": "https://www.olx.pl/d/oferta/sprzedam-garaz-ul-skladowa-wysoki-dlugi-zadbany-ksiega-wieczysta-CID3-ID1dwuY4.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Sprzedam Garaż – ul. Składowa, wysoki, długi, zadbany, księga wieczysta",
+          "price": 85000,
+          "negotiable": false,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.239157,
+          "lon": 22.580557,
+          "precision": "street",
+          "address": "Składowa",
+          "loc_raw": "Puławy - Dzisiaj o 04:44",
+          "date_iso": "2026-11-30",
+          "date_label": "dzisiaj o 04:44",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "price_history": [
+            85000
+          ],
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "first_seen": "2026-11-30",
+          "is_new": true,
+          "reactivated": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2241,
+        "lon": 22.5731
+      },
+      "address": "Spacerowa",
+      "offers": [
+        {
+          "id": "1115259185",
+          "url": "https://www.olx.pl/d/oferta/miejsce-parkingowe-do-wynajecia-CID3-ID1dtwRn.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Miejsce parkingowe do wynajęcia",
+          "price": 160,
+          "negotiable": false,
+          "transaction": "wynajem",
+          "type": "miejsce_parkingowe",
+          "lat": 51.224141,
+          "lon": 22.573066,
+          "precision": "street",
+          "address": "Spacerowa",
+          "loc_raw": "Puławy - 27 listopada 2026",
+          "date_iso": "2026-11-27",
+          "date_label": "27 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "price_history": [
+            160
+          ],
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "first_seen": "2026-11-30",
+          "is_new": true,
+          "reactivated": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2475,
+        "lon": 22.5582
+      },
+      "address": "Hugona Kołłątaja",
+      "offers": [
+        {
+          "id": "1113704499",
+          "url": "https://www.olx.pl/d/oferta/garaz-murowany-przy-ul-kollataja-pustej-CID3-ID1dmZpN.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Garaż murowany przy ul. Kołłątaja/Pustej",
+          "price": 100000,
+          "negotiable": true,
+          "transaction": "sprzedaz",
+          "type": "garaz",
+          "lat": 51.247506,
+          "lon": 22.558168,
+          "precision": "street",
+          "address": "Hugona Kołłątaja",
+          "loc_raw": "Puławy - 20 listopada 2026",
+          "date_iso": "2026-11-20",
+          "date_label": "20 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": true,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            100000
+          ],
+          "first_seen": "2026-11-20",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        },
+        {
+          "id": "1100476970",
+          "url": "https://www.olx.pl/d/oferta/wynajme-garaz-przy-ul-kollataja-CID3-ID1ctuky.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Wynajmę garaż przy ul. Kołłątaja",
+          "price": 500,
+          "negotiable": false,
+          "transaction": "wynajem",
+          "type": "garaz",
+          "lat": 51.247506,
+          "lon": 22.558168,
+          "precision": "street",
+          "address": "Hugona Kołłątaja",
+          "loc_raw": "Puławy - 26 października 2026",
+          "date_iso": "2026-10-26",
+          "date_label": "26 października 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": false,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            500
+          ],
+          "first_seen": "2026-11-10",
+          "is_new": false,
+          "last_refreshed_at": null,
           "active": false,
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-11-25",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.228,
+        "lon": 22.5729
+      },
+      "address": "Piaskowa",
+      "offers": [
+        {
+          "id": "1113263662",
+          "url": "https://www.olx.pl/d/oferta/garaz-murowany-magazyn-z-kw-pulawy-naprzeciwko-hali-piaskowa-w-cenie-dodatkowe-miejsce-parkingowe-przed-wjazdem-CID3-ID1dl8Jv.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Garaż murowany / Magazyn z KW – Puławy (naprzeciwko Hali Piaskowa) + w cenie dodatkowe miejsce parkingowe przed wjazdem",
+          "price": 109000,
+          "negotiable": true,
+          "transaction": "sprzedaz",
+          "type": "miejsce_parkingowe",
+          "lat": 51.228049,
+          "lon": 22.572944,
+          "precision": "street",
+          "address": "Piaskowa",
+          "loc_raw": "Puławy - 18 listopada 2026",
+          "date_iso": "2026-11-18",
+          "date_label": "18 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": true,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            109000
+          ],
+          "first_seen": "2026-11-20",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.224,
+        "lon": 22.5737
+      },
+      "address": "Spacerowa 6",
+      "offers": [
+        {
+          "id": "1033465078",
+          "url": "https://www.olx.pl/d/oferta/miejsce-postojowe-w-garazu-podziemnym-pulawy-spacerowa-6-CID3-ID17VjtA.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Miejsce postojowe w garazu podziemnym Puławy Spacerowa 6",
+          "price": 85000,
+          "negotiable": true,
+          "transaction": "sprzedaz",
+          "type": "miejsce_parkingowe",
+          "lat": 51.224018,
+          "lon": 22.57365,
+          "precision": "exact",
+          "address": "Spacerowa 6",
+          "loc_raw": "Puławy - 04 listopada 2026",
+          "date_iso": "2026-11-04",
+          "date_label": "04 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": true,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            85000
+          ],
+          "first_seen": "2026-11-10",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
+          "refreshed_recently": false
+        }
+      ]
+    },
+    {
+      "coords": {
+        "lat": 51.2364,
+        "lon": 22.5711
+      },
+      "address": "1 Maja 2027",
+      "offers": [
+        {
+          "id": "1109359759",
+          "url": "https://www.olx.pl/d/oferta/zimowanie-lodzie-jachty-kampery-przyczepy-kempingowe-przechowywanie-samochodu-auta-ocieplana-hala-garaz-parczew-CID3-ID1d4L9l.html?search_reason=search%7Corganic",
+          "source": "olx",
+          "title": "Zimowanie – łodzie jachty kampery przyczepy kempingowe przechowywanie samochodu auta OCIEPLANA HALA garaż | PARCZEW",
+          "price": 900,
+          "negotiable": false,
+          "transaction": "wynajem",
+          "type": "garaz",
+          "lat": 51.236371,
+          "lon": 22.571057,
+          "precision": "exact",
+          "address": "1 Maja 2027",
+          "loc_raw": "Parczew - 02 listopada 2026",
+          "date_iso": "2026-11-02",
+          "date_label": "02 listopada 2026",
+          "area_m2": null,
+          "price_per_m2": null,
+          "promoted": false,
+          "reactivated": true,
+          "price_trend": null,
+          "previous_price": null,
+          "price_changed_at": null,
+          "price_history": [
+            900
+          ],
+          "first_seen": "2026-11-10",
+          "is_new": false,
+          "last_refreshed_at": null,
+          "active": true,
+          "last_seen": "2026-11-30",
           "refreshed_recently": false
         }
       ]
@@ -4233,48 +4721,6 @@
             600
           ],
           "first_seen": "2026-11-14",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": false,
-          "last_seen": "2026-11-28",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.271,
-        "lon": 22.5424
-      },
-      "address": "Melomanów 1",
-      "offers": [
-        {
-          "id": "1108591769",
-          "url": "https://www.olx.pl/d/oferta/wynajme-garaz-ul-melomanow-1-lublin-CID3-ID1d1xmp.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Wynajmę garaż, ul. Melomanów 1 Lublin",
-          "price": 500,
-          "negotiable": false,
-          "transaction": "wynajem",
-          "type": "garaz",
-          "lat": 51.270975,
-          "lon": 22.542367,
-          "precision": "exact",
-          "address": "Melomanów 1",
-          "loc_raw": "Lublin - 29 października 2026",
-          "date_iso": "2026-10-29",
-          "date_label": "29 października 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            500
-          ],
-          "first_seen": "2026-10-29",
           "is_new": false,
           "last_refreshed_at": null,
           "active": false,
@@ -4495,207 +4941,6 @@
     },
     {
       "coords": {
-        "lat": 51.2475,
-        "lon": 22.5582
-      },
-      "address": "Hugona Kołłątaja",
-      "offers": [
-        {
-          "id": "1113704499",
-          "url": "https://www.olx.pl/d/oferta/garaz-murowany-przy-ul-kollataja-pustej-CID3-ID1dmZpN.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Garaż murowany przy ul. Kołłątaja/Pustej",
-          "price": 100000,
-          "negotiable": true,
-          "transaction": "sprzedaz",
-          "type": "garaz",
-          "lat": 51.247506,
-          "lon": 22.558168,
-          "precision": "street",
-          "address": "Hugona Kołłątaja",
-          "loc_raw": "Puławy - 20 listopada 2026",
-          "date_iso": "2026-11-20",
-          "date_label": "20 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            100000
-          ],
-          "first_seen": "2026-11-20",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": false,
-          "last_seen": "2026-11-26",
-          "refreshed_recently": false
-        },
-        {
-          "id": "1100476970",
-          "url": "https://www.olx.pl/d/oferta/wynajme-garaz-przy-ul-kollataja-CID3-ID1ctuky.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Wynajmę garaż przy ul. Kołłątaja",
-          "price": 500,
-          "negotiable": false,
-          "transaction": "wynajem",
-          "type": "garaz",
-          "lat": 51.247506,
-          "lon": 22.558168,
-          "precision": "street",
-          "address": "Hugona Kołłątaja",
-          "loc_raw": "Puławy - 26 października 2026",
-          "date_iso": "2026-10-26",
-          "date_label": "26 października 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            500
-          ],
-          "first_seen": "2026-11-10",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": false,
-          "last_seen": "2026-11-25",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.228,
-        "lon": 22.5729
-      },
-      "address": "Piaskowa",
-      "offers": [
-        {
-          "id": "1113263662",
-          "url": "https://www.olx.pl/d/oferta/garaz-murowany-magazyn-z-kw-pulawy-naprzeciwko-hali-piaskowa-w-cenie-dodatkowe-miejsce-parkingowe-przed-wjazdem-CID3-ID1dl8Jv.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Garaż murowany / Magazyn z KW – Puławy (naprzeciwko Hali Piaskowa) + w cenie dodatkowe miejsce parkingowe przed wjazdem",
-          "price": 109000,
-          "negotiable": true,
-          "transaction": "sprzedaz",
-          "type": "miejsce_parkingowe",
-          "lat": 51.228049,
-          "lon": 22.572944,
-          "precision": "street",
-          "address": "Piaskowa",
-          "loc_raw": "Puławy - 18 listopada 2026",
-          "date_iso": "2026-11-18",
-          "date_label": "18 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            109000
-          ],
-          "first_seen": "2026-11-20",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": false,
-          "last_seen": "2026-11-26",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.224,
-        "lon": 22.5737
-      },
-      "address": "Spacerowa 6",
-      "offers": [
-        {
-          "id": "1033465078",
-          "url": "https://www.olx.pl/d/oferta/miejsce-postojowe-w-garazu-podziemnym-pulawy-spacerowa-6-CID3-ID17VjtA.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Miejsce postojowe w garazu podziemnym Puławy Spacerowa 6",
-          "price": 85000,
-          "negotiable": true,
-          "transaction": "sprzedaz",
-          "type": "miejsce_parkingowe",
-          "lat": 51.224018,
-          "lon": 22.57365,
-          "precision": "exact",
-          "address": "Spacerowa 6",
-          "loc_raw": "Puławy - 04 listopada 2026",
-          "date_iso": "2026-11-04",
-          "date_label": "04 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            85000
-          ],
-          "first_seen": "2026-11-10",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": false,
-          "last_seen": "2026-11-26",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.2364,
-        "lon": 22.5711
-      },
-      "address": "1 Maja 2027",
-      "offers": [
-        {
-          "id": "1109359759",
-          "url": "https://www.olx.pl/d/oferta/zimowanie-lodzie-jachty-kampery-przyczepy-kempingowe-przechowywanie-samochodu-auta-ocieplana-hala-garaz-parczew-CID3-ID1d4L9l.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Zimowanie – łodzie jachty kampery przyczepy kempingowe przechowywanie samochodu auta OCIEPLANA HALA garaż | PARCZEW",
-          "price": 900,
-          "negotiable": false,
-          "transaction": "wynajem",
-          "type": "garaz",
-          "lat": 51.236371,
-          "lon": 22.571057,
-          "precision": "exact",
-          "address": "1 Maja 2027",
-          "loc_raw": "Parczew - 02 listopada 2026",
-          "date_iso": "2026-11-02",
-          "date_label": "02 listopada 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            900
-          ],
-          "first_seen": "2026-11-10",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": false,
-          "last_seen": "2026-11-26",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
         "lat": 51.2548,
         "lon": 22.5862
       },
@@ -4730,48 +4975,6 @@
           "first_seen": "2026-10-26",
           "is_new": false,
           "last_refreshed_at": "2026-11-16",
-          "active": false,
-          "last_seen": "2026-11-25",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.2605,
-        "lon": 22.569
-      },
-      "address": "Ludwika Hirszfelda",
-      "offers": [
-        {
-          "id": "1100909669",
-          "url": "https://www.olx.pl/d/oferta/garaz-17-20m2-na-sprzedaz-przy-ulicy-hirszfelda-CID3-ID1cwiTz.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "GARAZ 17,20m2 na sprzedaz przy ulicy Hirszfelda",
-          "price": 110000,
-          "negotiable": false,
-          "transaction": "sprzedaz",
-          "type": "garaz",
-          "lat": 51.260513,
-          "lon": 22.568976,
-          "precision": "street",
-          "address": "Ludwika Hirszfelda",
-          "loc_raw": "Lublin - Odświeżono dnia 24 października 2026",
-          "date_iso": "2026-10-24",
-          "date_label": "Odświeżono dnia 24 października 2026",
-          "area_m2": 17.2,
-          "price_per_m2": 6395,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            110000
-          ],
-          "first_seen": "2026-09-27",
-          "is_new": false,
-          "last_refreshed_at": "2026-10-24",
           "active": false,
           "last_seen": "2026-11-25",
           "refreshed_recently": false
@@ -6652,48 +6855,6 @@
     },
     {
       "coords": {
-        "lat": 51.2589,
-        "lon": 22.573
-      },
-      "address": "Unicka 4",
-      "offers": [
-        {
-          "id": "1082516148",
-          "url": "https://www.olx.pl/d/oferta/miejsce-postojowe-w-garazu-podziemnym-lublin-ul-unicka-4-os-wiktoryn-CID3-ID1bg7TS.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "miejsce postojowe w garażu podziemnym Lublin ul. Unicka 4 (oś. Wiktoryn)",
-          "price": 300,
-          "negotiable": false,
-          "transaction": "wynajem",
-          "type": "miejsce_parkingowe",
-          "lat": 51.25893,
-          "lon": 22.573018,
-          "precision": "exact",
-          "address": "Unicka 4",
-          "loc_raw": "Lublin - 15 października 2026",
-          "date_iso": "2026-10-15",
-          "date_label": "15 października 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            300
-          ],
-          "first_seen": "2026-07-01",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": false,
-          "last_seen": "2026-11-09",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
         "lat": 51.2209,
         "lon": 22.5116
       },
@@ -7323,132 +7484,6 @@
           "refreshed_recently": false
         }
       ]
-    },
-    {
-      "coords": {
-        "lat": 51.2685,
-        "lon": 22.5633
-      },
-      "address": "Józefa Mackiewicza",
-      "offers": [
-        {
-          "id": "1102179592",
-          "url": "https://www.olx.pl/d/oferta/garaz-podziemny-czechow-miejsce-postojowe-CID3-ID1cADgc.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Garaż podziemny _ Czechów _ miejsce postojowe",
-          "price": 350,
-          "negotiable": false,
-          "transaction": "wynajem",
-          "type": "miejsce_parkingowe",
-          "lat": 51.26846,
-          "lon": 22.563298,
-          "precision": "street",
-          "address": "Józefa Mackiewicza",
-          "loc_raw": "Lublin - 02 października 2026",
-          "date_iso": "2026-10-02",
-          "date_label": "02 października 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            350
-          ],
-          "first_seen": "2026-10-02",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": false,
-          "last_seen": "2026-10-31",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.2233,
-        "lon": 22.4947
-      },
-      "address": "Kryształowa 13",
-      "offers": [
-        {
-          "id": "1083280057",
-          "url": "https://www.olx.pl/d/oferta/miejsce-parkingowe-w-garazu-podziemnym-lublin-krysztalowa-13-CID3-ID1bjkCZ.html?search_reason=search%7Corganic",
-          "source": "olx",
-          "title": "Miejsce parkingowe w garażu podziemnym. Lublin, Kryształowa 13",
-          "price": 350,
-          "negotiable": false,
-          "transaction": "wynajem",
-          "type": "miejsce_parkingowe",
-          "lat": 51.223329,
-          "lon": 22.494682,
-          "precision": "exact",
-          "address": "Kryształowa 13",
-          "loc_raw": "Lublin - 02 października 2026",
-          "date_iso": "2026-10-02",
-          "date_label": "02 października 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            350
-          ],
-          "first_seen": "2026-07-03",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": false,
-          "last_seen": "2026-10-31",
-          "refreshed_recently": false
-        }
-      ]
-    },
-    {
-      "coords": {
-        "lat": 51.2572,
-        "lon": 22.5889
-      },
-      "address": "Franciszka Kleeberga 16",
-      "offers": [
-        {
-          "id": "1101969639",
-          "url": "https://www.otodom.pl/pl/oferta/sprzedaz-garazu-kleeberga-16-w-lublinie-ID4DkPH",
-          "source": "otodom",
-          "title": "Sprzedaż garażu Kleeberga 16 w Lublinie",
-          "price": 97200,
-          "negotiable": false,
-          "transaction": "sprzedaz",
-          "type": "garaz",
-          "lat": 51.257195,
-          "lon": 22.588905,
-          "precision": "exact",
-          "address": "Franciszka Kleeberga 16",
-          "loc_raw": "Lublin - 01 października 2026",
-          "date_iso": "2026-10-01",
-          "date_label": "01 października 2026",
-          "area_m2": null,
-          "price_per_m2": null,
-          "promoted": false,
-          "reactivated": false,
-          "price_trend": null,
-          "previous_price": null,
-          "price_changed_at": null,
-          "price_history": [
-            97200
-          ],
-          "first_seen": "2026-10-01",
-          "is_new": false,
-          "last_refreshed_at": null,
-          "active": false,
-          "last_seen": "2026-10-31",
-          "refreshed_recently": false
-        }
-      ]
     }
   ],
   "off_map_products": [
@@ -7457,6 +7492,12 @@
       "url": "https://www.olx.pl/d/oferta/garaze-blaszaki-garaz-12x6-drewnopodobny-filc-gratis-CID3-IDNAKrz.html?search_reason=search%7Corganic",
       "title": "garaze blaszaki garaz 12x6 Drewnopodobny filc gratis",
       "price": 24000
+    },
+    {
+      "id": "661458963",
+      "url": "https://www.olx.pl/d/oferta/garaz-blaszany-7x6-drewnopodobny-CID3-IDILpGX.html?search_reason=search%7Corganic",
+      "title": "Garaz blaszany 7x6 drewnopodobny",
+      "price": 14000
     }
   ]
 }
