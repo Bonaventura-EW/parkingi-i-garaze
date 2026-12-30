@@ -7,6 +7,16 @@ Projekt nie ma numerów wersji — wpisy są datowane, najnowsze na górze.
 Automatyczne commity odświeżające dane (`chore: refresh scraped offers`)
 nie są tu odnotowywane.
 
+## 2026-12-30
+
+### Naprawione
+
+- Scraper: uszkodzony (nieczytelny jako JSON) `data.json` z poprzedniego
+  przebiegu nie jest już cicho traktowany jak pierwsze uruchomienie —
+  skan loguje ostrzeżenie i zapisuje to w historii, a `monitoring.html`
+  pokazuje krytyczny alert. Wcześniej taka sytuacja zerowała bez śladu
+  datę pierwszego pojawienia się i historię cen dla całej bazy ofert.
+
 ## 2026-10-13
 
 ### Naprawione
