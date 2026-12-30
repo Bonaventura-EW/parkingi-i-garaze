@@ -567,17 +567,25 @@ def price_stats(subset):
 
 
 def load_previous_offers():
-    """Returns {offer_id: offer_dict} from the data.json written by the last run, or {}."""
+    """Returns (offers, db_corrupted). offers is {offer_id: offer_dict} from the
+    data.json written by the last run, or {} if there's nothing to load yet.
+    db_corrupted is True only when data.json exists but isn't valid JSON — unlike
+    a missing file (first run, expected), that silently wipes first_seen/
+    price_history/trend for the whole database if treated the same way, so
+    callers must flag it instead of swallowing it like a normal first run.
+    """
     try:
         with open(DATA_PATH, encoding="utf-8") as f:
             prev = json.load(f)
-    except (FileNotFoundError, json.JSONDecodeError):
-        return {}
+    except FileNotFoundError:
+        return {}, False
+    except json.JSONDecodeError:
+        return {}, True
     offers = {}
     for m in prev.get("markers", []):
         for o in m["offers"]:
             offers[o["id"]] = o
-    return offers
+    return offers, False
 
 
 def merge_with_history(on_map, previous_offers, now):
@@ -705,7 +713,7 @@ def merge_with_history(on_map, previous_offers, now):
     return on_map, new_count, newly_inactive_count, reactivated_count, price_change_count, price_drop_count, price_increase_count
 
 
-def assemble(items, previous_offers, now, cache):
+def assemble(items, previous_offers, now, cache, db_corrupted=False):
     on_map, off_map = [], []
     for it in items:
         if it["is_product"]:
@@ -799,6 +807,12 @@ def assemble(items, previous_offers, now, cache):
         # computed; analityka.html masks them into gaps for the flow charts —
         # that's a presentation concern, not something baked into the log.
         "coverage_gap": coverage_gap,
+        # True when data.json from the previous run existed but failed to parse,
+        # so previous_offers came back empty and every offer in this scan looks
+        # "new" — first_seen/price_history/trend reset for the whole database.
+        # monitoring.html surfaces this as a critical alert. Older history.jsonl
+        # lines predate this field — readers treat a missing value as False.
+        "db_corrupted": db_corrupted,
         # Direction of price changes this scan (analityka.html: czy rynek się
         # obniża czy podnosi). Events, not offers — an offer cut twice in one
         # scan is two events. Older history.jsonl lines predate these fields —
@@ -851,9 +865,15 @@ def main():
     cache = load_cache()
     items = geocode_items(items, cache)
 
-    previous_offers = load_previous_offers()
+    previous_offers, db_corrupted = load_previous_offers()
+    if db_corrupted:
+        print(
+            f"WARNING: {DATA_PATH} exists but is not valid JSON — treating as empty "
+            "history (first_seen/price_history/trend reset for every offer this run)",
+            file=sys.stderr,
+        )
     now = datetime.now(timezone.utc)
-    data, scan_meta = assemble(items, previous_offers, now, cache)
+    data, scan_meta = assemble(items, previous_offers, now, cache, db_corrupted)
     with open(CACHE_PATH, "w", encoding="utf-8") as f:
         json.dump(cache, f, ensure_ascii=False, indent=2)
     with open(DATA_PATH, "w", encoding="utf-8") as f:

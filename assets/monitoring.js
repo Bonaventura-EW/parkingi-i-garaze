@@ -241,13 +241,17 @@
     function renderAlerts(history, last) {
         var box = document.getElementById("source-alert");
         var alerts = sourceAlerts(history);
-        if (!alerts.length) {
+        // Last scan's data.json was unreadable: previous_offers came back empty,
+        // so first_seen/price_history/trend silently reset for every offer —
+        // nothing else in this file would catch that, so flag it directly.
+        var dbCorrupted = !!(last && last.db_corrupted);
+        if (!alerts.length && !dbCorrupted) {
             box.hidden = true;
             box.className = "source-alert";
             return;
         }
-        // A single dead source makes the whole bar critical (red); otherwise it's a warning (amber).
-        var hasDead = alerts.some(function (a) { return a.level === "dead"; });
+        // A single dead source or a corrupted database makes the whole bar critical (red); otherwise it's a warning (amber).
+        var hasDead = dbCorrupted || alerts.some(function (a) { return a.level === "dead"; });
         box.className = "source-alert" + (hasDead ? "" : " is-warning");
 
         var lines = alerts.map(function (a) {
@@ -261,9 +265,16 @@
                 "</strong> zwraca wyraźnie mniej ofert niż zwykle (" + a.last +
                 " zamiast ~" + Math.round(a.baseline) + " z ostatnich skanów).";
         });
+        if (dbCorrupted) {
+            lines.unshift("🚨 Ostatni skan zastał uszkodzony plik <strong>data.json</strong> — historia ofert " +
+                "(pierwsze wystąpienie, zmiany cen) wyzerowana w tym przebiegu.");
+        }
         var advice = hasDead
             ? "Sprawdź scraper — możliwa blokada portalu (WAF / zmiana HTML)."
             : "Możliwy throttling lub częściowa blokada portalu — warto sprawdzić scraper.";
+        if (dbCorrupted) {
+            advice += " Sprawdź też ostatni commit danych — data.json mógł zostać zapisany niepoprawnie.";
+        }
         box.innerHTML = lines.join("<br>") + "<br>" + advice;
         box.hidden = false;
     }
